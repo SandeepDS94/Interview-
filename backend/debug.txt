@@ -1,0 +1,4 @@
+Route hit
+Inside try block
+Model initialized
+Sending request
